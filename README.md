@@ -36,6 +36,8 @@ must not send analytics. The canonical production hostname is the apex;
 `www.vibecodingforadults.com` permanently redirects to it while preserving the
 path and query string.
 
+Optional X ad measurement is off by default. `PUBLIC_X_AD_MEASUREMENT=true` at build time enables a consent prompt for X click IDs and withdrawal on the privacy page; the paired course platform feature must also be configured. Review the consent and actual pixel requests in isolation before activation. No purchase depends on consent.
+
 Both purchase buttons emit the Plausible custom event `Course access click`
 using the existing site-specific script and its `plausible-event-name` class.
 Its matching custom-event goal belongs to the private `vibecodingforadults.com`

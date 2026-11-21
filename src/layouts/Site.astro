@@ -55,6 +55,7 @@ const socialImage = new URL(socialCard.src, 'https://vibecodingforadults.com').h
     </script>}
   <AgentMetadata /></head>
   <body class="course-page">
+    {import.meta.env.PUBLIC_X_AD_MEASUREMENT === 'true' && <script is:inline src="/x-consent.js" defer></script>}
     <a class="skip" href="#main">Skip to content</a>
     <header class="course-header wrap">
       <a class="brand" href="/" aria-label="Vibe Coding for Adults home">
