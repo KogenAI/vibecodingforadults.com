@@ -140,3 +140,21 @@ footer > div:last-child { text-align: right; }
   .brand-compact { font-size: 13px; }
   h1 { font-size: 43px; }
 }
+
+.examples { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; padding-block: 64px; border-block: 1px solid var(--line); }
+.examples figure { margin: 0; min-width: 0; }
+.examples figure:first-child img { width: 100%; max-width: 606px; }
+.examples figure:nth-child(2) img { width: 100%; max-width: 322px; }
+.examples figcaption { max-width: 55ch; margin-top: 24px; }
+.examples figcaption h3 { font-size: 20px; }
+.examples figcaption p { font-size: 16px; }
+.examples .prototype { color: var(--muted); font-weight: 600; }
+.hero-art { justify-content: center; }
+.course-details { display: block; }
+.price-card { max-width: 700px; margin-inline: auto; }
+.price { font-size: clamp(32px, 4vw, 48px); }
+@media (max-width: 700px) {
+  .examples { grid-template-columns: 1fr; gap: 48px; padding-block: 48px; }
+  .hero-art { display: flex; }
+  .hero-art img { width: min(100%, 240px); }
+}
