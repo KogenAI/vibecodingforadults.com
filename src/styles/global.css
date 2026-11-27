@@ -50,8 +50,15 @@ h3 { font-size: 24px; letter-spacing: -.02em; line-height: 1.25; }
 .button:hover { background: #ff832b; border-color: #ff832b; }
 .text-link { display: inline-flex; align-items: center; gap: 20px; font-size: 16px; font-weight: 500; }
 .byline { margin: 28px 0 0; font-size: 14px; color: var(--muted); }
-.hero-art { position: relative; min-height: 436px; padding: 28px; border: 1px solid var(--line); border-radius: 12px; background: #fff; display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; }
-.hero-art img { width: 85%; align-self: center; margin-block: 20px; }
+.bundle-card { padding: clamp(22px, 3vw, 32px); border: 1px solid var(--line); border-radius: 12px; background: #fff; font-size: 16px; line-height: 1.45; }
+.bundle-card h2 { font-size: clamp(28px, 3vw, 38px); }
+.bundle-card > p { margin: 12px 0 0; }
+.bundle-list { margin: 18px 0 0; }
+.bundle-list > div { border-top: 1px solid var(--line); padding-block: 8px; }
+.bundle-list dt { font-weight: 700; }
+.bundle-list dd { margin: 0; }
+.bundle-card .bundle-dates { margin-top: 4px; color: var(--muted); font-size: 14px; }
+.bundle-card .bundle-buyers { margin-top: 16px; }
 .art-label { font-size: 14px; line-height: 1.4; color: var(--muted); }
 .art-caption { font-size: 15px; font-weight: 600; }
 .method-band { background: var(--ink); color: var(--paper); padding-block: 64px; }
@@ -96,7 +103,6 @@ footer > div:last-child { text-align: right; }
 @media (max-width: 950px) {
   .hero { gap: 32px; }
   h1 { font-size: 58px; }
-  .hero-art { min-height: 380px; padding: 24px; }
   .method-grid { gap: 28px; }
   .section-heading, .course-details { gap: 40px; }
   .practice-section { gap: 32px; padding: 32px; }
@@ -114,8 +120,6 @@ footer > div:last-child { text-align: right; }
   .hero .eyebrow { font-size: 11px; }
   .intro { font-size: 18px; }
   .actions { gap: 22px; }
-  .hero-art { min-height: 0; padding: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
-  .hero-art img { grid-column: 2; grid-row: 1 / 3; width: 100%; margin: 0; }
   .art-label { align-self: start; }
   .art-caption { font-size: 12px; align-self: end; }
   .method-band { padding-block: 48px; }
@@ -149,12 +153,9 @@ footer > div:last-child { text-align: right; }
 .examples figcaption h3 { font-size: 20px; }
 .examples figcaption p { font-size: 16px; }
 .examples .prototype { color: var(--muted); font-weight: 600; }
-.hero-art { justify-content: center; }
 .course-details { display: block; }
 .price-card { max-width: 700px; margin-inline: auto; }
 .price { font-size: clamp(32px, 4vw, 48px); }
 @media (max-width: 700px) {
   .examples { grid-template-columns: 1fr; gap: 48px; padding-block: 48px; }
-  .hero-art { display: flex; }
-  .hero-art img { width: min(100%, 240px); }
 }

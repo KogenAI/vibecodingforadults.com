@@ -22,9 +22,18 @@ const lessons = [
         </div>
         <p class="byline">With <a href="https://almirsarajcic.com">Almir Sarajčić</a></p>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <img src="/brand/mark-light.svg" alt="" width="320" height="320" fetchpriority="high" />
-      </div>
+      <aside class="bundle-card" id="bundle" aria-labelledby="bundle-title">
+        <h2 id="bundle-title">Year-end bundle</h2>
+        <p>Included with the <strong>$49 course</strong> through <time datetime="2026-12-31">December 31, 2026</time>.</p>
+        <dl class="bundle-list">
+          <div><dt>The course</dt><dd>Start with the lessons that are out now. Get the rest as they’re released.</dd></div>
+          <div><dt>Companion ebook</dt><dd>Included when it comes out.</dd></div>
+          <div><dt>Kogen Studio</dt><dd>One beta workspace for the app you build alongside the course.</dd></div>
+          <div><dt>Who Does AI?</dt><dd>Practitioner access.</dd></div>
+        </dl>
+        <p class="bundle-dates">Both start in <time datetime="2026-12">December</time> and run through <time datetime="2027-02-28">February 28, 2027</time>.</p>
+        <p class="bundle-buyers"><strong>Already bought the course? You’re in.</strong></p>
+      </aside>
     </section>
     <section class="examples wrap" aria-label="Lesson examples">
       <figure>
@@ -55,7 +64,7 @@ const lessons = [
       <p class="format-note">These are target lengths. Agent generation and evaluation runs can take additional time.</p>
     </section>
     <section class="course-details wrap" aria-labelledby="details-title">
-      <div class="price-card"><p class="price">$49 · one-time payment</p><p>Start with the published lessons today. One payment includes the remaining lessons as they’re released.</p><p>The price for new buyers becomes $99 after the final lesson is released.</p><a class="button plausible-event-name=Course+access+click" href="https://course.vibecodingforadults.com/">Get the course · $49 <span aria-hidden="true">↗</span></a></div>
+      <div class="price-card"><h2 id="details-title" class="price">$49 · one-time payment</h2><p>Get the full course and the <a href="#bundle">year-end bundle</a> through December 31.</p><a class="button plausible-event-name=Course+access+click" href="https://course.vibecodingforadults.com/">Get the course · $49 <span aria-hidden="true">↗</span></a></div>
     </section>
   </main>
 </Site>
